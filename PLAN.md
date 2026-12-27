@@ -21,7 +21,7 @@ A step-by-step checklist to build, test, and deploy the project cleanly.
 - [x] **Checkpoint 6: Eval Harness & Cost Tracking**
   - Run an evaluation script against `sample_conversations.jsonl` to measure outcome accuracy and ₹ cost per rescued shipment.
 
-- [ ] **Checkpoint 7: Next.js Frontend (WhatsApp Chat + Ops Console)**
+- [x] **Checkpoint 7: Next.js Frontend (WhatsApp Chat + Ops Console)**
   - Build the live shipment list with filters, WhatsApp-style chat view, human takeover toggle, event timeline, and metrics dashboard.
 
 - [ ] **Checkpoint 8: Final Docs, End-to-End Testing & Live Deployment**
