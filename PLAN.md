@@ -15,7 +15,7 @@ A step-by-step checklist to build, test, and deploy the project cleanly.
 - [x] **Checkpoint 4: Multilingual AI Agent & Safety Guardrails**
   - Build the Groq-powered conversation agent (English, Hindi, Hinglish, Tamil) with PII masking, no discount/refund promises, `STOP` opt-out, 1-reminder rule, and structured outcome write-back to TMS.
 
-- [ ] **Checkpoint 5: FastAPI Server & Automated Eval Hooks**
+- [x] **Checkpoint 5: FastAPI Server & Automated Eval Hooks**
   - Expose REST APIs for the frontend and the exact required eval endpoints (`POST /api/eval/conversations` and `POST /api/eval/conversations/{id}/messages`).
 
 - [ ] **Checkpoint 6: Eval Harness & Cost Tracking**
