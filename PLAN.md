@@ -18,7 +18,7 @@ A step-by-step checklist to build, test, and deploy the project cleanly.
 - [x] **Checkpoint 5: FastAPI Server & Automated Eval Hooks**
   - Expose REST APIs for the frontend and the exact required eval endpoints (`POST /api/eval/conversations` and `POST /api/eval/conversations/{id}/messages`).
 
-- [ ] **Checkpoint 6: Eval Harness & Cost Tracking**
+- [x] **Checkpoint 6: Eval Harness & Cost Tracking**
   - Run an evaluation script against `sample_conversations.jsonl` to measure outcome accuracy and ₹ cost per rescued shipment.
 
 - [ ] **Checkpoint 7: Next.js Frontend (WhatsApp Chat + Ops Console)**

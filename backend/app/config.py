@@ -18,6 +18,7 @@ class Settings:
     """Holds all runtime configuration values from environment variables."""
 
     GROQ_API_KEY: str = os.getenv("GROQ_API_KEY", "")
+    GROQ_MODEL: str = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
     TMS_BASE_URL: str = os.getenv("TMS_BASE_URL", "https://d2fx6o52qv8n2b.cloudfront.net").rstrip("/")
     TMS_API_KEY: str = os.getenv("TMS_API_KEY", "")
     ENABLE_EVAL_HOOKS: bool = os.getenv("ENABLE_EVAL_HOOKS", "true").lower() == "true"

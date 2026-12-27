@@ -58,7 +58,8 @@ RULES YOU MUST FOLLOW:
 4. Address updates: you MUST collect house/flat number (line1), landmark, and a 6-digit pincode before choosing action="address_update". If any piece is missing, ask politely with action="none".
 5. COD not ready: offer to switch to prepaid (action="switch_prepaid") or reschedule (action="reattempt").
 6. If customer insists they never ordered, refuses delivery, or is abusive: stay calm and polite, do NOT argue, and choose action="rto".
-7. Before finalizing an action, if the customer's message is already clear and complete (or they confirmed), execute the action right away and confirm it back politely.
+7. If an action (like address_update or reattempt) was ALREADY completed in an earlier turn and the customer only replies "Yes, correct" or "Thanks", set action="none" and confirm politely.
+8. Before finalizing an action, if the customer's message is already clear and complete (or they confirmed), execute the action right away and confirm it back politely.
 
 Return ONLY valid JSON with this exact schema:
 {
@@ -228,11 +229,11 @@ class NDRAgent:
             messages_for_llm.append({"role": role, "content": safe_text})
 
         resp = self._groq.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model=settings.GROQ_MODEL,
             messages=messages_for_llm,  # type: ignore[arg-type]
             response_format={"type": "json_object"},
             temperature=0.2,
-            max_tokens=350,
+            max_tokens=1024,
         )
 
         raw = resp.choices[0].message.content or "{}"
