@@ -9,7 +9,7 @@ A step-by-step checklist to build, test, and deploy the project cleanly.
 - [x] **Checkpoint 2: Reliable TMS Client**
   - Build a Python client for the TMS API with rate limiting (30 req/min), retries with exponential backoff for `500` errors, pagination, pincode serviceability check, and `Idempotency-Key` headers on writes.
 
-- [ ] **Checkpoint 3: Database & Shipment Timeline**
+- [x] **Checkpoint 3: Database & Shipment Timeline**
   - Set up SQLite tables for shipments, conversations, messages, opt-outs, and a per-shipment event timeline.
 
 - [ ] **Checkpoint 4: Multilingual AI Agent & Safety Guardrails**
