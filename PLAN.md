@@ -6,7 +6,7 @@ A step-by-step checklist to build, test, and deploy the project cleanly.
   - Write `docs/discovery.md` (users, current process, success metrics, scope, risks).
   - Inspect the TMS Sandbox API docs and create a sandbox tenant key.
 
-- [ ] **Checkpoint 2: Reliable TMS Client**
+- [x] **Checkpoint 2: Reliable TMS Client**
   - Build a Python client for the TMS API with rate limiting (30 req/min), retries with exponential backoff for `500` errors, pagination, pincode serviceability check, and `Idempotency-Key` headers on writes.
 
 - [ ] **Checkpoint 3: Database & Shipment Timeline**
