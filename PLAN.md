@@ -24,5 +24,5 @@ A step-by-step checklist to build, test, and deploy the project cleanly.
 - [x] **Checkpoint 7: Next.js Frontend (WhatsApp Chat + Ops Console)**
   - Build the live shipment list with filters, WhatsApp-style chat view, human takeover toggle, event timeline, and metrics dashboard.
 
-- [ ] **Checkpoint 8: Final Docs, End-to-End Testing & Live Deployment**
+- [x] **Checkpoint 8: Final Docs, End-to-End Testing & Live Deployment**
   - Complete `ARCHITECTURE.md` and `README.md`, test in incognito, push to public GitHub repo, and deploy live links.
