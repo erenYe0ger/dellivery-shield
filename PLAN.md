@@ -12,7 +12,7 @@ A step-by-step checklist to build, test, and deploy the project cleanly.
 - [x] **Checkpoint 3: Database & Shipment Timeline**
   - Set up SQLite tables for shipments, conversations, messages, opt-outs, and a per-shipment event timeline.
 
-- [ ] **Checkpoint 4: Multilingual AI Agent & Safety Guardrails**
+- [x] **Checkpoint 4: Multilingual AI Agent & Safety Guardrails**
   - Build the Groq-powered conversation agent (English, Hindi, Hinglish, Tamil) with PII masking, no discount/refund promises, `STOP` opt-out, 1-reminder rule, and structured outcome write-back to TMS.
 
 - [ ] **Checkpoint 5: FastAPI Server & Automated Eval Hooks**
